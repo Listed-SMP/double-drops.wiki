@@ -1,1 +1,1 @@
-e
+# How to install DoubleDrops v1 pre-release version 1.1
