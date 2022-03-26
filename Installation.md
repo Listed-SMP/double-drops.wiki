@@ -3,3 +3,5 @@
 ### 1) Find what host your using.
 
 This plugin works on all servers, if your hosted on a [pterodactyl panel](https://pterodactyl.io/), a popular host or even your own PC! This plugin will work with all 3! 
+
+**Some Popular Hosting Options**
