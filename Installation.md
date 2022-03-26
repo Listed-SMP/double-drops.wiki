@@ -7,3 +7,4 @@ This plugin works on all servers, if your hosted on a [pterodactyl panel](https:
 **Some Popular Hosting Options**
 
 1) [ReviveNode](https://revivenode.com/minecraft.html?)
+2) [PebbleHost](https://pebblehost.com/minecraft/budget)
