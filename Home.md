@@ -1,1 +1,3 @@
-Welcome to the double-drops wiki!
+# DoubleDrops Wiki!
+
+### FAQ:
