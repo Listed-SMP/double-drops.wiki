@@ -8,3 +8,4 @@ This plugin works on all servers, if your hosted on a [pterodactyl panel](https:
 
 1) [ReviveNode](https://revivenode.com/minecraft.html?)
 2) [PebbleHost](https://pebblehost.com/minecraft/budget)
+3) [Shockbyte](https://shockbyte.com/)
