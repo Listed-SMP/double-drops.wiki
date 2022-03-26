@@ -14,4 +14,4 @@ This plugin works on all servers, if your hosted on a [pterodactyl panel](https:
 
 Locate the _/plugins_ folder and drag the _doubledrops-1.0-SNAPSHOT.jar_ file into the plugins folder, then restart your server and it should be installed!
 
-_(Disclaimer: The physical plugin is free, but if you choose a popular hosting service, it might not be free.)
+_(Disclaimer: The physical plugin is free, but if you choose a popular hosting service, it might not be free.)_
